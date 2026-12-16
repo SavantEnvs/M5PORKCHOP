@@ -1,0 +1,11 @@
+project: savantenvs/M5PORKCHOP
+target: fuzz_do_no_ham
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_do_no_ham
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_do_no_ham/testsuite

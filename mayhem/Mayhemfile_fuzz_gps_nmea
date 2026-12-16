@@ -1,0 +1,11 @@
+project: savantenvs/M5PORKCHOP
+target: fuzz_gps_nmea
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_gps_nmea
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gps_nmea/testsuite
