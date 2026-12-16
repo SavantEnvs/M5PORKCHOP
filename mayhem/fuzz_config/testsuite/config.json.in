@@ -1,0 +1,1 @@
+{"gps":{"enabled":true,"rxPin":1,"txPin":2,"baud":115200},"wifi":{"channelHopInterval":250,"lockTime":4000,"randomizeMAC":true,"otaSSID":"pork","wpaSecKey":"0123456789abcdef"},"ble":{"burstInterval":200},"personality":{"name":"Porkchop","mood":50}}
